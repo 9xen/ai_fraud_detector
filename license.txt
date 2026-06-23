@@ -1,0 +1,18 @@
+
+---
+
+## 3️⃣ **src/__init__.py**
+
+```python
+"""
+AI_Finance_Portfolio - একটি AI-চালিত ফিন্যান্সিয়াল অ্যানালাইসিস সিস্টেম
+"""
+
+__version__ = "1.0.0"
+__author__ = "আপনার নাম"
+
+from .fraud_detector import FraudDetector
+from .market_predictor import MarketPredictor
+from .doc_analyzer import DocAnalyzer
+
+__all__ = ['FraudDetector', 'MarketPredictor', 'DocAnalyzer']
